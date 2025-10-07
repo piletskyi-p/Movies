@@ -1,0 +1,267 @@
+#divBlock{
+    margin-left: 20%;
+    margin-right: 20%;
+}
+
+.headerContainer{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 20px;
+}
+
+.flexdiv{
+    display: flex;
+}
+
+.mainheader{
+    background-image: url(https://img.wallpapersafari.com/desktop/1440/900/72/60/7wuDGS.jpg)
+}
+
+.headerSearch{
+    color: white;
+    padding: 30px;
+
+}
+
+.textsearch{
+    width: 90%;
+    padding: 10px;
+}
+
+.headerBtn{
+    margin-left: 20px;
+}
+
+.headerContent{
+    background-color: #EEEEEE;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+    padding: 15px;
+    padding-top: 20px;
+}
+
+.mainContent{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    background-color: white;
+    flex-wrap: wrap;
+}
+
+.movie{
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    margin: 20px;
+}
+
+.selectedTitle{
+    color: #F94141;
+    font: 30pt arial;
+    font-weight: bold;
+}
+
+.filmImg{
+    width: 300px;
+    height: 450px;
+}
+
+.selectedFilmImg{
+    width: 300px;
+    height: 430px;
+}
+
+.selectedInfo{
+    padding: 10px;
+    color: white;
+    font: 12pt arial;
+    font-weight: normal;
+    flex-basis: 20;
+}
+
+.filmDeacription{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.nameYear{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    margin-top: 5px;
+}
+
+#title{
+    font: 15pt arial;
+    font-stretch: condensed
+}
+
+#year{
+    font: 13pt arial;
+    border: 1px solid #E6E5E5;
+    border-radius: 5px;
+    padding: 2px;
+}
+
+#genre{
+    font: 13pt arial;
+    font-stretch: condensed
+}
+
+.footer{
+    background-color: #3B3B3B;
+    color: red;
+    padding: 25px;
+    font: 13pt arial;
+}
+
+.NotFound{
+    font: 40pt Courier;
+    text-align: center;
+    margin: 20%; 
+}
+
+.logo{
+    color: red;
+}
+
+.logoAndSearchBtn{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 30px;
+}
+
+.selectedFilm{
+    display: flex;
+    flex-direction: row;
+    padding: 30px;
+    justify-content: space-around;
+}
+
+.switch-field {
+    display: flex;
+    margin-bottom: 36px;
+    overflow: hidden;
+}
+
+.switch-field input {
+    position: absolute !important;
+    clip: rect(0, 0, 0, 0);
+    height: 1px;
+    width: 1px;
+    border: 0;
+    overflow: hidden;
+}
+
+.switch-field label {
+    background-color: #525252;
+    color: white;
+    font-size: 14px;
+    line-height: 1;
+    text-align: center;
+    padding: 8px 16px;
+    margin-left: 20px;
+    border: 1px solid rgba(0, 0, 0, 0.2);
+    border-radius: 7px;
+    box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.3), 0 1px rgba(255, 255, 255, 0.1);
+    transition: all 0.1s ease-in-out;
+}
+
+.switch-field label:hover {
+    cursor: pointer;
+}
+
+.switch-field input:checked + label {
+    background-color: #F84949;
+    box-shadow: none;
+}
+
+h2 {
+    font-size: 18px;
+    margin-bottom: 8px;
+}
+.searchBy{
+    margin-top:8px;
+}
+
+.searchBtn{
+    background-color: #F84949;
+    color: white;
+    font-size: 14px;
+    line-height: 1;
+    text-align: center;
+    padding: 8px 16px;
+    margin-left: 20px;
+    border: 1px solid rgba(0, 0, 0, 0.2);
+    border-radius: 7px;
+    box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.3), 0 1px rgba(255, 255, 255, 0.1);
+    transition: all 0.1s ease-in-out;
+}
+
+.switch-field-sort {
+    margin-top: -3px;
+ }
+
+.switch-field-sort label {
+    color: black;
+    font-size: 16px;
+    margin-left: 10px;
+    font: 12pt arial;
+ }
+
+.switch-field-sort input{
+    visibility:hidden;
+}
+
+.switch-field-sort input:checked + label {
+    color: #F84949;
+}
+
+.filmNumber{
+    font: 12pt arial;
+    color: black;
+}
+
+.searchedGenre{
+    margin-left: 50px;
+}
+
+.headerContentForGenre{
+    background-color: #EEEEEE;
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    padding: 15px;
+    padding-top: 20px;
+    font: 12pt arial;
+}
+
+.searchSelectedBtn{
+    background-color: #EEEEEE; /* Green */
+    border: none;
+    color: red;
+    padding: 10px 20px; 
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 15px bold;
+    border-radius: 5px;
+}
+
+.selectMovie{
+    text-decoration: none;
+    color: black;
+}
+
+.sortByOptions{
+    text-decoration: none;
+    color: black;
+    margin-left: 20px;
+    font: 12pt arial;
+}
